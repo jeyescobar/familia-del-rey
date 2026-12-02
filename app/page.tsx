@@ -941,7 +941,7 @@ function formatEventTime(time: string) {
                 </a>
 
                 <a
-                  href="https://www.instagram.com/youthhdr/"
+                  href="https://www.instagram.com/lafamiliadelreypr/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-zinc-400 hover:text-white transition-colors"
